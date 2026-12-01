@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.28.0"
+  version: "1.29.0"
 
 package:
   name: bedrock-agentcore
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/b/bedrock-agentcore/bedrock_agentcore-${{ version }}.tar.gz
-  sha256: f15467bf9a710e196b435516a08a03cd6491a3e51174b0db58511c3949c3b612
+  sha256: 6169dde5aaa2be361400541b9a6ea517e6641e8d2aab2975cfae524795515b8b
 
 build:
   number: 0
@@ -23,8 +23,8 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - boto3 >=1.44.5
-    - botocore >=1.44.5
+    - boto3 >=1.44.15
+    - botocore >=1.44.15
     - pydantic >=2.0.0,<2.41.3
     - urllib3 >=1.26.0
     - starlette >=0.46.2
